@@ -39,19 +39,6 @@
 
 ---
 
-<h3 align="center">📊 GitHub Statistics</h3>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Artin-ZZ&show_icons=true&include_all_commits=true&theme=radical&hide_border=true" alt="GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Artin-ZZ&theme=radical&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artin-ZZ&layout=compact&theme=radical&hide_border=true" alt="Most used programming languages" />
-</p>
-
----
-
 <h3 align="center">🏆 GitHub Profile Trophies</h3>
 
 <p align="center">
